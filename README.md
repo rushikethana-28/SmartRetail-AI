@@ -1,12 +1,15 @@
 # SmartRetail AI
 ### AI-Powered Retail Inventory, POS Billing & Decision Support System
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?logo=vercel)](https://capstone-project-ashy-delta.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React 19](https://img.shields.io/badge/Frontend-React_19-61DAFB?logo=react)](https://react.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/UI-TailwindCSS_v4-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-336791?logo=postgresql)](https://www.postgresql.org/)
 [![OpenAI](https://img.shields.io/badge/AI-OpenAI_GPT--4o--mini-412991?logo=openai)](https://platform.openai.com/)
+
+**Live Application:** [https://capstone-project-ashy-delta.vercel.app](https://capstone-project-ashy-delta.vercel.app)
 
 ---
 
